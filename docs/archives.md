@@ -34,7 +34,12 @@ folder's `index.html` at the folder's address, so `…/name.php` still works
 Because those pages are now served one folder deeper, their relative links
 (`images/x.png`, `../ispass11.css`, `committee.php`) were rewritten to the
 absolute paths they originally pointed at. Nothing else in any page was
-changed; every non-PHP file is byte-for-byte identical to the original.
+changed, apart from the analytics snippet below; every non-PHP file is byte-for-byte identical to the original.
+
+One more change was made for privacy: the 2021–2026 pages loaded Google
+Analytics (a retired `UA-` property), which sets cookies and sends visitor data
+to Google without consent. That one `<script>` snippet was removed from each
+page. IEEE's own cookie notice on the 2019–2026 pages was left in place.
 
 ## How they were made, and how to check them
 

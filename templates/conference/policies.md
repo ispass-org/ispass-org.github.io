@@ -1,6 +1,6 @@
 ---
 title: Conference Policies
-description: Code of conduct, event conduct and safety policy, and the open conference statement that apply at ISPASS {{YEAR}}.
+description: Event conduct and safety, the IEEE Computer Society broadening participation (open conference) statement, and privacy at ISPASS {{YEAR}}.
 nav: none
 order: 90
 ---
@@ -31,9 +31,12 @@ ISPASS {{YEAR}} fully supports the IEEE Event Conduct and Safety Statement:
 Source and translations: [IEEE Event Conduct and Safety Statement for
 Conferences](https://events.ieee.org/planning-basics/general-guidelines/ieee-event-conduct-and-safety-statement-for-conferences/).
 
-## IEEE Computer Society Open Conference Statement
+## Broadening participation: the IEEE Computer Society Open Conference Statement
 
-ISPASS {{YEAR}} endorses the IEEE Computer Society Open Conference Statement:
+Broadening participation in computing is a goal ISPASS shares with its sponsor,
+the IEEE Computer Society. ISPASS {{YEAR}} endorses the Society's broadening
+participation statement for conferences, the IEEE Computer Society Open
+Conference Statement:
 
 > Expanding participation in computing is central to the goals of the IEEE
 > Computer Society and all of its conferences. The IEEE Computer Society is
@@ -49,7 +52,11 @@ ISPASS {{YEAR}} endorses the IEEE Computer Society Open Conference Statement:
 > All individuals are entitled to participate in any IEEE Computer Society
 > activity free of discrimination and harassment.
 
-[The statement as a PDF](/files/ieee-cs-open-conference-statement.pdf).
+Source: [IEEE Computer Society Open Conference
+Statements](https://ieeecs-media.computer.org/media/technical-activities/ieee-computer-society-open-statement.pdf)
+([copy kept on this site](/files/ieee-cs-open-conference-statement.pdf)). The
+Society also publishes [best practices for broadening participation at
+conferences](https://www.computer.org/conferences/broadening-participation-best-practices).
 
 ## Reporting a problem
 
@@ -58,9 +65,38 @@ member of the [Organizing Committee](/{{YEAR}}/committee/), or to on-site staff 
 venue security. You can also report it directly to IEEE at
 [eventconduct@ieee.org](mailto:eventconduct@ieee.org).
 
-## Data and privacy
+## Privacy and data protection (GDPR)
 
-This website sets no cookies, includes no analytics or advertising trackers, and
-sends no data to third parties. External systems linked from this site —
-registration, paper submission and the IEEE digital library — operate under
-their own privacy policies.
+ISPASS {{YEAR}} is sponsored by the IEEE Computer Society, and personal data
+connected with the conference is handled under the [IEEE Privacy
+Policy](https://www.ieee.org/security-privacy.html). IEEE applies the same level
+of protection to every participant, whether or not they live in the European
+Union.
+
+**This website.** The ISPASS {{YEAR}} pages are static files. They set no cookies,
+use no analytics or advertising trackers, and collect no personal data, so there is nothing to consent to and no cookie banner. Like any
+web server, the hosting provider (GitHub Pages) receives the IP address of each
+request in order to deliver the page; see the [GitHub privacy
+statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+**Registration and submission.** Registering for the conference, submitting a
+paper or poster, and applying for a travel grant happen on external systems
+linked from this site, each under its own privacy policy. Registration is
+subject to the [IEEE Privacy Policy](https://www.ieee.org/security-privacy.html)
+and the [IEEE Event Terms and
+Conditions](https://www.ieee.org/conferences/event-terms-and-conditions.html),
+which registrants are asked to accept when they register.
+
+**People named on this site.** For committee members and speakers the site
+publishes only a name, an affiliation and, where the person has provided one, a
+link to a public profile or a photograph. To have your details corrected or
+removed, contact the [Organizing Committee](/{{YEAR}}/committee/).
+
+**Your rights.** To see, correct or delete personal data that IEEE holds about
+you, or to change your communication preferences, use the [IEEE Privacy
+Portal](https://www.ieee.org/ieee-privacyportal/app/managePreferences) or write
+to [privacy@ieee.org](mailto:privacy@ieee.org).
+
+**Earlier editions.** The archived websites of past ISPASS editions are kept as
+they were published. Some of them show IEEE's cookie notice or embed
+third-party content such as maps, which may set cookies of their own.

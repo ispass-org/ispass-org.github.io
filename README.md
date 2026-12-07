@@ -7,9 +7,8 @@ One repository serves both the permanent ISPASS landing page and every annual
 conference site. Adding the next year's conference is one command; the rest is
 editing YAML and Markdown.
 
-> **Status: local only.** Nothing has been deployed. `ispass.org` has not been
-> modified in any way — no DNS, no uploads, no redirects, no changes to the
-> existing site.
+> **Status: live.** The site is published at <https://ispass.org/> by GitHub
+> Pages. Every push to `main` deploys; see [docs/deployment.md](docs/deployment.md).
 
 ## Quick start
 
