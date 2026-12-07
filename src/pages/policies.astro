@@ -7,7 +7,7 @@ const site = loadSite();
 
 <SiteLayout
   title="Policies"
-  description="Conduct, open conference and publication policies that apply at every ISPASS."
+  description="Conduct, broadening participation, publication and privacy policies that apply at every ISPASS."
 >
   <div class="page-header">
     <div class="wrap">
@@ -36,10 +36,18 @@ const site = loadSite();
       <div class="section-head"><h2>This website</h2></div>
       <p>
         This site is a set of static files. It sets no cookies, includes no
-        analytics or advertising trackers, and sends no data about you to any
-        third party. External systems linked from it — registration, paper
-        submission and the IEEE digital library — operate under their own
-        privacy policies.
+        analytics or advertising trackers, and collects no
+        personal data. The hosting provider (GitHub Pages) receives the IP
+        address of each request in order to deliver the page. External systems
+        linked from this site — registration, paper submission and the IEEE
+        digital library — operate under their own privacy policies; IEEE
+        systems follow the
+        <a href="https://www.ieee.org/security-privacy.html" rel="noopener">IEEE Privacy Policy</a>.
+      </p>
+      <p>
+        The archived websites of past editions are kept as they were published.
+        Some of them show IEEE's cookie notice or embed third-party content such
+        as maps, which may set cookies of their own.
       </p>
     </section>
   </div>
@@ -54,4 +62,5 @@ const site = loadSite();
   .policy-title { font-family: var(--font-display); font-size: var(--step-1); margin-bottom: var(--s-1); }
   .privacy { margin-top: var(--s-8); }
   .privacy p { max-width: var(--measure); color: var(--ink-2); }
+  .privacy p + p { margin-top: var(--s-3); }
 </style>

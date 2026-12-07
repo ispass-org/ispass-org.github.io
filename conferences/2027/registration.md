@@ -39,6 +39,14 @@ proceedings, and papers that are not presented are withdrawn from it. See
 Students attending ISPASS 2027 may be eligible for financial support; see
 [Student Travel Grants](/2027/student-travel-grants/).
 
+## Privacy
+
+Registration is handled by an IEEE registration system, not by this website.
+Registrants are asked to accept the [IEEE Privacy
+Policy](https://www.ieee.org/security-privacy.html) and the [IEEE Event Terms
+and Conditions](https://www.ieee.org/conferences/event-terms-and-conditions.html).
+See [Privacy and data protection](/2027/policies/#privacy-and-data-protection-gdpr).
+
 ## Questions
 
 Registration questions should go to the ISPASS 2027 Registration Chair; see the

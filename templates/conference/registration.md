@@ -37,6 +37,14 @@ Papers without a registered author are not included in the proceedings. See
 Students attending ISPASS {{YEAR}} may be eligible for financial support; see
 [Student Travel Grants](/{{YEAR}}/student-travel-grants/).
 
+## Privacy
+
+Registration is handled by an IEEE registration system, not by this website.
+Registrants are asked to accept the [IEEE Privacy
+Policy](https://www.ieee.org/security-privacy.html) and the [IEEE Event Terms
+and Conditions](https://www.ieee.org/conferences/event-terms-and-conditions.html).
+See [Privacy and data protection](/{{YEAR}}/policies/#privacy-and-data-protection-gdpr).
+
 ## Questions
 
 Registration questions should go to the ISPASS {{YEAR}} Registration Chair; see the

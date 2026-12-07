@@ -44,11 +44,16 @@ policies:
       A safe, productive and welcoming environment at every IEEE event, with no
       tolerance for discrimination, harassment or bullying. Concerns can be
       reported to eventconduct@ieee.org.
-  - title: "IEEE Computer Society Open Conference Statement"
+  - title: "Broadening Participation: IEEE Computer Society Open Conference Statement"
     url: "/files/ieee-cs-open-conference-statement.pdf"
     description: >-
       The Computer Society's commitment to broad participation in all of its
       activities, free of discrimination and harassment.
+  - title: "IEEE Privacy Policy"
+    url: "https://www.ieee.org/security-privacy.html"
+    description: >-
+      How IEEE collects, uses and protects personal data, including under the
+      GDPR. It covers conference registration and other IEEE systems.
   - title: "IEEE Intellectual Property Rights"
     url: "https://www.ieee.org/publications/rights"
     description: >-
