@@ -8,8 +8,7 @@ show_dates: [submission, review, notification]
 ---
 
 :::note
-The ISPASS 2027 submission site has not opened yet. It will be linked here when
-it does.
+Submit your abstract and paper at **<https://ispass2027.hotcrp.com/>**.
 :::
 
 ## Requirements
