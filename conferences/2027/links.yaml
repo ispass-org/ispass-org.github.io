@@ -10,7 +10,7 @@
 # IEEE registration pages and CPS camera-ready portals are per-conference.
 # ---------------------------------------------------------------------------
 
-paper_submission: null          # e.g. https://ispass2027.hotcrp.com/
+paper_submission: "https://ispass2027.hotcrp.com/"
 poster_submission: null         # separate HotCRP instance for poster abstracts
 artifact_submission: null       # artifact evaluation HotCRP instance
 camera_ready: null              # IEEE CPS submission portal

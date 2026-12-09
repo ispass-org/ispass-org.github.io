@@ -7,8 +7,9 @@ show_dates: [submission, review, notification, conference]
 ---
 
 :::note
-The ISPASS 2027 submission site has not opened yet. It will be linked from this
-page and from the [Paper Submission Instructions](/2027/submission/).
+Papers are submitted through HotCRP: **<https://ispass2027.hotcrp.com/>**. An abstract is required
+before a full paper can be submitted; see
+[Important Dates](/2027/dates/) for the deadlines.
 :::
 
 The IEEE International Symposium on Performance Analysis of Systems and Software
@@ -109,6 +110,9 @@ in person, or remotely under an exception approved in advance by the chairs — 
 withdrawn from the proceedings and does not appear in IEEE Xplore.
 
 ## How to submit
+
+Submit your abstract and paper at **[https://ispass2027.hotcrp.com/](https://ispass2027.hotcrp.com/)**. Please read the
+[Paper Submission Instructions](/2027/submission/) first.
 
 Questions about the call may be sent to the General Chair, Brandon Reagen, or
 the Program Chair, Jason Lowe-Power.
