@@ -48,13 +48,13 @@
 
 - id: workshop-proposal
   name: "Workshop and tutorial proposals"
-  date: null
+  date: 2027-02-17
   timezone: "AoE"
   category: workshop
 
 - id: workshop-notification
   name: "Workshop and tutorial notification"
-  date: null
+  date: 2027-02-22
   timezone: "AoE"
   category: workshop
 
