@@ -50,8 +50,10 @@ roles:
       - name: "Sana Damani"
         affiliation: "NVIDIA"
 
-  - role: "Artifact Evaluation Chairs"
-    people: []
+  - role: "Artifact Evaluation Chair"
+    people:
+      - name: "Ben Feinberg"
+        affiliation: "Sandia National Laboratories"
 
   - role: "Student Travel Grants Chair"
     people:
